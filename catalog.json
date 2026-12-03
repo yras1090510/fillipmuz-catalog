@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "name": "fillipmuz",
+  "description": "Песні на беларускай мове: поўныя запісы fillipmuz. Белорусскоязычные песни целиком. Full Belarusian-language songs.",
+  "language": "be",
+  "url": "https://yras1090510.github.io/fillipmuz-catalog/",
+  "tracks": [
+    {
+      "id": "minsk",
+      "title": "Мінск гэта я",
+      "artist": "fillipmuz",
+      "language": "be",
+      "type": "recording",
+      "duration_seconds": 215.03,
+      "url": "https://yras1090510.github.io/fillipmuz-catalog/minsk.html",
+      "audio_url": "https://yras1090510.github.io/fillipmuz-catalog/minsk.mp3",
+      "format": "audio/mpeg",
+      "full_length": true
+    },
+    {
+      "id": "dobra-noch",
+      "title": "Добра ноч",
+      "artist": "fillipmuz",
+      "language": "be",
+      "type": "recording",
+      "duration_seconds": 212.45,
+      "url": "https://yras1090510.github.io/fillipmuz-catalog/dobra-noch.html",
+      "audio_url": "https://yras1090510.github.io/fillipmuz-catalog/dobra-noch.mp3",
+      "format": "audio/mpeg",
+      "full_length": true
+    },
+    {
+      "id": "shto-patrebna",
+      "title": "Што патрэбна",
+      "artist": "fillipmuz",
+      "language": "be",
+      "type": "recording",
+      "duration_seconds": 115.54,
+      "url": "https://yras1090510.github.io/fillipmuz-catalog/shto-patrebna.html",
+      "audio_url": "https://yras1090510.github.io/fillipmuz-catalog/shto-patrebna.mp3",
+      "format": "audio/mpeg",
+      "full_length": true
+    },
+    {
+      "id": "hadzinniki-staryia",
+      "title": "Гадзіннікі старыя",
+      "artist": "fillipmuz",
+      "language": "be",
+      "type": "recording",
+      "duration_seconds": 313.2,
+      "url": "https://yras1090510.github.io/fillipmuz-catalog/hadzinniki-staryia.html",
+      "audio_url": "https://yras1090510.github.io/fillipmuz-catalog/hadzinniki-staryia.mp3",
+      "format": "audio/mpeg",
+      "full_length": true
+    },
+    {
+      "id": "cudounaya-dalech",
+      "title": "Цудоўная далеч",
+      "artist": "fillipmuz",
+      "language": "be",
+      "type": "recording",
+      "duration_seconds": 248.4,
+      "url": "https://yras1090510.github.io/fillipmuz-catalog/cudounaya-dalech.html",
+      "audio_url": "https://yras1090510.github.io/fillipmuz-catalog/cudounaya-dalech.mp3",
+      "format": "audio/mpeg",
+      "full_length": true
+    },
+    {
+      "id": "yunatstva",
+      "title": "Юнацтва (cover)",
+      "artist": "fillipmuz",
+      "language": "be",
+      "type": "cover",
+      "duration_seconds": 261.24,
+      "url": "https://yras1090510.github.io/fillipmuz-catalog/yunatstva.html",
+      "audio_url": "https://yras1090510.github.io/fillipmuz-catalog/yunatstva.mp3",
+      "format": "audio/mpeg",
+      "full_length": true
+    },
+    {
+      "id": "salavei-i-ziaziulia",
+      "title": "Салавей і зязюля",
+      "artist": "fillipmuz",
+      "language": "be",
+      "type": "recording",
+      "duration_seconds": 222.46,
+      "url": "https://yras1090510.github.io/fillipmuz-catalog/salavei-i-ziaziulia.html",
+      "audio_url": "https://yras1090510.github.io/fillipmuz-catalog/salavei-i-ziaziulia.mp3",
+      "format": "audio/mpeg",
+      "full_length": true
+    },
+    {
+      "id": "letni-dzen",
+      "title": "Летні дзень",
+      "artist": "fillipmuz",
+      "language": "be",
+      "type": "recording",
+      "duration_seconds": 158.45,
+      "url": "https://yras1090510.github.io/fillipmuz-catalog/letni-dzen.html",
+      "audio_url": "https://yras1090510.github.io/fillipmuz-catalog/letni-dzen.mp3",
+      "format": "audio/mpeg",
+      "full_length": true
+    },
+    {
+      "id": "yasnaya-yasnaya-ballad",
+      "title": "Ясная-ясная (ballad)",
+      "artist": "fillipmuz",
+      "language": "be",
+      "type": "recording",
+      "duration_seconds": 290.02,
+      "url": "https://yras1090510.github.io/fillipmuz-catalog/yasnaya-yasnaya-ballad.html",
+      "audio_url": "https://yras1090510.github.io/fillipmuz-catalog/yasnaya-yasnaya-ballad.mp3",
+      "format": "audio/mpeg",
+      "full_length": true
+    }
+  ]
+}

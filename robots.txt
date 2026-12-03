@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yras1090510.github.io/fillipmuz-catalog/sitemap.xml
