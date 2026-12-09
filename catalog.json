@@ -112,6 +112,18 @@
       "audio_url": "https://yras1090510.github.io/fillipmuz-catalog/yasnaya-yasnaya-ballad.mp3",
       "format": "audio/mpeg",
       "full_length": true
+    },
+    {
+      "id": "zima",
+      "title": "Зіма",
+      "artist": "fillipmuz",
+      "language": "be",
+      "type": "recording",
+      "duration_seconds": 178.2,
+      "url": "https://yras1090510.github.io/fillipmuz-catalog/zima.html",
+      "audio_url": "https://yras1090510.github.io/fillipmuz-catalog/zima.mp3",
+      "format": "audio/mpeg",
+      "full_length": true
     }
   ]
 }
